@@ -1,102 +1,69 @@
-import { Eye, Lock, Share2, Map, ShieldAlert } from 'lucide-react';
 import Link from 'next/link';
+import { Shield, Car, BellRing, Users, ArrowRight } from 'lucide-react';
 
-export default function PrivacyPolicy() {
+export default function LandingPage() {
   return (
-    <div className="flex flex-col lg:flex-row gap-8 w-full">
-      <div className="w-full lg:w-2/5 flex flex-col gap-6">
-        <div className="p-6 bg-white rounded-2xl shadow-sm border border-[#E5E7EB]">
-          <h2 className="text-lg font-bold mb-4 flex items-center gap-2">
-            <Eye className="w-5 h-5 text-[#3B82F6]" />
-            Information We Collect
-          </h2>
-          <p className="text-sm text-[#6B7280] mb-6 leading-relaxed">
-            When you use NearbyHelp to register a vehicle or participate as a responder, we collect the following information to identify you during emergency alerts.
-          </p>
-          <div className="space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between p-3 bg-[#F9FAFB] rounded-lg gap-2">
-              <div className="text-xs uppercase tracking-wider text-[#6B7280] font-semibold">Vehicle Info</div>
-              <div className="text-sm font-medium text-[#111827]">Number Plate, Model, Color</div>
-            </div>
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between p-3 bg-[#F9FAFB] rounded-lg gap-2">
-              <div className="text-xs uppercase tracking-wider text-[#6B7280] font-semibold">Personal Details</div>
-              <div className="text-sm font-medium text-[#111827]">Name, Contact, Blood Group</div>
-            </div>
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between p-3 bg-[#F9FAFB] rounded-lg gap-2">
-              <div className="text-xs uppercase tracking-wider text-[#6B7280] font-semibold">Location Data</div>
-              <div className="text-sm font-medium text-[#111827]">Real-time during active alerts</div>
-            </div>
-          </div>
-          <button className="mt-6 w-full py-3 border-2 border-dashed border-[#E5E7EB] text-[#3B82F6] font-semibold rounded-xl text-sm">
-            Request Data Export (JSON)
-          </button>
+    <div className="flex flex-col gap-16 w-full max-w-5xl mx-auto py-8">
+      {/* Hero Section */}
+      <div className="text-center flex flex-col items-center">
+        <div className="w-16 h-16 bg-[#1E3A8A] text-white rounded-2xl flex items-center justify-center mb-6 shadow-lg">
+          <Shield className="w-8 h-8" strokeWidth={2.5} />
         </div>
-        
-        <div className="p-6 bg-white rounded-2xl shadow-sm border border-[#E5E7EB]">
-           <h2 className="text-lg font-bold mb-4 flex items-center gap-2">
-            <Lock className="w-5 h-5 text-[#3B82F6]" />
-            Data Security
-          </h2>
+        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[#111827] mb-6 tracking-tight max-w-3xl">
+          Community-Powered <br className="hidden sm:block" />
+          <span className="text-[#3B82F6]">Emergency Response</span>
+        </h1>
+        <p className="text-lg sm:text-xl text-[#6B7280] max-w-2xl mb-10 leading-relaxed">
+          NearbyHelp connects drivers in distress with local volunteers. Register your vehicle, broadcast instant SOS alerts, and help keep your community safe on the road.
+        </p>
+        <Link href="/main" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#1E3A8A] text-white font-bold rounded-xl hover:bg-[#3B82F6] transition-colors shadow-lg shadow-blue-900/20 hover:shadow-xl group text-lg w-full sm:w-auto">
+          Launch App
+          <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+        </Link>
+      </div>
+
+      {/* Features Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="p-8 bg-white rounded-2xl shadow-sm border border-[#E5E7EB] flex flex-col items-start text-left hover:border-[#3B82F6] transition-colors">
+          <div className="w-12 h-12 bg-blue-50 text-[#3B82F6] rounded-xl flex items-center justify-center mb-6">
+            <Car className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-[#111827] mb-3">Register Your Vehicle</h3>
           <p className="text-sm text-[#6B7280] leading-relaxed">
-            We employ standard security practices to protect your data. Your data is retained as long as you have an active registration with NearbyHelp. You can request full deletion of your data at any time.
+            Securely store your car's details and emergency contacts so responders know exactly who to look for during an incident.
+          </p>
+        </div>
+
+        <div className="p-8 bg-white rounded-2xl shadow-sm border border-[#E5E7EB] flex flex-col items-start text-left hover:border-[#DC2626] transition-colors">
+          <div className="w-12 h-12 bg-red-50 text-[#DC2626] rounded-xl flex items-center justify-center mb-6">
+            <BellRing className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-[#111827] mb-3">Instant SOS Alerts</h3>
+          <p className="text-sm text-[#6B7280] leading-relaxed">
+            With one tap, broadcast your live location and vehicle information to registered helpers within a 5km radius.
+          </p>
+        </div>
+
+        <div className="p-8 bg-white rounded-2xl shadow-sm border border-[#E5E7EB] flex flex-col items-start text-left hover:border-[#16A34A] transition-colors">
+          <div className="w-12 h-12 bg-green-50 text-[#16A34A] rounded-xl flex items-center justify-center mb-6">
+            <Users className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-[#111827] mb-3">Community Network</h3>
+          <p className="text-sm text-[#6B7280] leading-relaxed">
+            Act as a responder. Receive push notifications when someone nearby needs assistance and navigate directly to their location.
           </p>
         </div>
       </div>
 
-      <div className="w-full lg:w-3/5 flex flex-col gap-6">
-        <div className="p-6 bg-white rounded-2xl shadow-sm border border-[#E5E7EB]">
-          <h2 className="text-lg font-bold mb-4 flex items-center gap-2">
-            <Share2 className="w-5 h-5 text-[#3B82F6]" />
-            How We Use Your Information
-          </h2>
-          <div className="space-y-6">
-            <div className="flex items-start justify-between gap-4">
-              <div>
-                <h3 className="text-sm font-bold text-[#111827]">Alert Broadcasting</h3>
-                <p className="text-xs text-[#6B7280] mt-1">To broadcast your vehicle and contact details to nearby helpers during an active alert.</p>
-              </div>
-              <div className="w-12 h-6 bg-[#16A34A] rounded-full relative shrink-0">
-                <div className="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
-              </div>
-            </div>
-            <div className="flex items-start justify-between gap-4">
-              <div>
-                <h3 className="text-sm font-bold text-[#111827]">Responder Notifications</h3>
-                <p className="text-xs text-[#6B7280] mt-1">To notify you of nearby incidents if you are acting as a responder.</p>
-              </div>
-              <div className="w-12 h-6 bg-[#16A34A] rounded-full relative shrink-0">
-                <div className="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
-              </div>
-            </div>
-            <div className="flex items-start justify-between gap-4">
-              <div>
-                <h3 className="text-sm font-bold text-[#111827]">Identity Verification</h3>
-                <p className="text-xs text-[#6B7280] mt-1">To ensure responders can identify the correct vehicle and contact emergency numbers.</p>
-              </div>
-              <div className="w-12 h-6 bg-[#16A34A] rounded-full relative shrink-0">
-                <div className="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="p-6 bg-[#FEF2F2] rounded-2xl border border-[#FEE2E2]">
-          <h2 className="text-lg font-bold text-[#DC2626] mb-2 flex items-center gap-2">
-            <ShieldAlert className="w-5 h-5" />
-            Data Deletion
-          </h2>
-          <p className="text-sm text-[#991B1B] mb-6">
-            Want to remove your data? Deleting your data is permanent. You will no longer be visible to responders, and all emergency contact links will be broken instantly.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/delete-data" className="flex-1 text-center bg-[#DC2626] text-white py-4 rounded-xl font-bold shadow-lg shadow-red-200">
-              Delete All My Data
-            </Link>
-            <button className="flex-1 bg-white border border-[#FCA5A5] text-[#991B1B] py-4 rounded-xl font-bold">
-              Deactivate Account
-            </button>
-          </div>
-        </div>
+      {/* CTA Section */}
+      <div className="p-10 bg-[#F9FAFB] rounded-3xl border border-[#E5E7EB] text-center flex flex-col items-center">
+        <h2 className="text-2xl font-bold text-[#111827] mb-4">Ready to join the network?</h2>
+        <p className="text-[#6B7280] mb-8 max-w-md">
+          No login required. Simply register your car details locally and become part of a safer driving community today.
+        </p>
+        <Link href="/main" className="px-8 py-4 bg-white border-2 border-[#E5E7EB] text-[#111827] font-bold rounded-xl hover:border-[#3B82F6] hover:text-[#3B82F6] transition-colors w-full sm:w-auto">
+          Open NearbyHelp
+        </Link>
       </div>
     </div>
   );
