@@ -1,0 +1,6 @@
+{
+  "name": "NearbyHelp Data Portal",
+  "description": "Privacy policy and data deletion request portal for the NearbyHelp app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
