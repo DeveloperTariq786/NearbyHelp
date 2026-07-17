@@ -15,12 +15,6 @@ export function Navigation() {
         Home
       </Link>
       <Link 
-        href="/main" 
-        className={`flex items-center h-full px-1 ${pathname === '/main' ? 'text-[#1E3A8A] border-b-2 border-[#1E3A8A]' : 'hover:text-[#1E3A8A] border-b-2 border-transparent'}`}
-      >
-        App
-      </Link>
-      <Link 
         href="/privacy" 
         className={`flex items-center h-full px-1 ${pathname === '/privacy' ? 'text-[#1E3A8A] border-b-2 border-[#1E3A8A]' : 'hover:text-[#1E3A8A] border-b-2 border-transparent'}`}
       >

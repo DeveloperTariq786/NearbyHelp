@@ -14,7 +14,7 @@ export default function LandingPage() {
           <span className="text-[#3B82F6]">Emergency Response</span>
         </h1>
         <p className="text-lg sm:text-xl text-[#6B7280] max-w-2xl mb-10 leading-relaxed">
-          NearbyHelp connects drivers in distress with local volunteers. Register your vehicle, broadcast instant SOS alerts, and help keep your community safe on the road.
+          NearbyHelp connects anyone in danger—like an accident or emergency—with local volunteers who can help. Register your vehicle, broadcast instant SOS alerts, and keep your community safe.
         </p>
         <Link href="/main" className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#1E3A8A] text-white font-bold rounded-xl hover:bg-[#3B82F6] transition-colors shadow-lg shadow-blue-900/20 hover:shadow-xl group text-lg w-full sm:w-auto">
           Launch App
